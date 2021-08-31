@@ -1,1 +1,0 @@
-Seed files are zipped and will need to extracted to obtain the `.smpl` file you need.
